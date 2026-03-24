@@ -1,0 +1,69 @@
+WLEEA App Privacy Policy
+Last updated: March 15, 2026
+
+The Washington Law Enforcement Exploring Advisors (WLEEA) built this app as an official tool for WLEEA members, advisors, and staff. This policy explains what information the app collects, how it is used, and your choices.
+
+Information We Collect
+
+Account credentials — When you log in, the app sends your username and password to the WLEEA website (wleea.com) to obtain an authentication token. Your credentials and token are stored in encrypted on-device storage (Android Keystore or iOS Keychain) so you can stay signed in and use biometric unlock.
+
+Profile information — The app retrieves your name, email, display name, and role from your WLEEA WordPress account. This information is cached locally in encrypted storage for offline display.
+
+Announcement read status — When you view an announcement, the app notifies the WLEEA server that you have read it so unread badges can be displayed accurately.
+
+Form submissions — If you submit a scholarship application or awards nomination through the app, the information you enter (name, email, agency, essay text, and any uploaded documents) is sent to the WLEEA server and forwarded to the WLEEA board via email. Uploaded files are temporarily stored on the server only long enough to send the email and are then deleted.
+
+Preferences — The app stores your home screen display preferences and biometric login setting locally in encrypted storage. These are never transmitted to any server.
+
+Two-factor authentication — If you have two-factor authentication (2FA) enabled on your WLEEA account, the app will prompt you for a verification code after you sign in. The code is sent to the WLEEA server for validation. No 2FA secrets or codes are stored on your device.
+
+Information We Do NOT Collect
+
+• No analytics or usage tracking — the app does not use Google Analytics, Firebase Analytics, or any third-party analytics service.
+• No crash reporting — the app does not send crash reports to any external service.
+• No advertising — the app contains no ads and no advertising SDKs.
+• No location data — the app does not request or collect your location.
+• No camera or microphone access.
+• No contacts, calendar, or phone data.
+• No device fingerprinting or advertising identifiers.
+
+Data Storage
+
+All sensitive data (credentials, tokens, profile details, and preferences) is stored in encrypted on-device storage backed by the Android Keystore or iOS Keychain. Downloaded documents (PDFs) are cached in the app's private directory and can be removed from the Documents screen. Cached images are stored only temporarily.
+
+Cookies
+
+The app uses strictly necessary cookies for WordPress authentication and web application firewall (WAF) session handling. These cookies are held in memory only and are discarded when the app is closed. No analytics, advertising, or tracking cookies are used.
+
+Data Transmission
+
+The app communicates exclusively with wleea.com over encrypted HTTPS connections. No data is shared with third-party services, advertisers, or external servers. The app enforces HTTPS-only connections; cleartext HTTP traffic is disabled.
+
+Biometric Authentication
+
+If you enable biometric login, your fingerprint or face data is handled entirely by your device's operating system. The app never accesses, stores, or transmits any biometric data — it only receives a pass or fail result from the OS.
+
+Permissions
+
+• Internet — Required to communicate with wleea.com.
+• Biometric / Fingerprint — Used for biometric login (optional).
+
+The app does not request access to your camera, location, contacts, storage, microphone, or any other sensitive permissions.
+
+Your Choices
+
+• You can disable biometric login at any time in Settings.
+• You can delete downloaded documents from the Documents screen.
+• You can delete your account and all associated data from the Profile screen.
+• Signing out clears your authentication token and cookies.
+• Uninstalling the app removes all locally stored data.
+
+Children's Privacy
+
+The App is designed for WLEEA members, advisors, and staff and is not directed at children under 13. WLEEA does not knowingly collect personal information from children under 13. If you believe a child under 13 has provided personal information through the App, please contact us at board@wleea.com so we can promptly remove it.
+
+Users between 16 and 18 years of age may use the App with parental or guardian consent as part of their participation in the Law Enforcement Exploring program.
+
+Contact
+
+If you have questions about this privacy policy, please contact the WLEEA board at board@wleea.com.
